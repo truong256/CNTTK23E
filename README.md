@@ -3,6 +3,70 @@
 **Trường Đại học Công nghệ Thông tin & Truyền thông - Đại học Thái Nguyên**
 
 Thư mục nộp bài tập và đồ án của sinh viên lớp **Phát triển ứng dụng phân tán** (K23.K1.D2.2627.CNTT K23E).
+
+## 📢 THÔNG BÁO: BÀI KIỂM TRA THƯỜNG XUYÊN SỐ 2
+
+Học phần Phát triển ứng dụng phân tán, lớp CNTT K23E
+
+### 1. ĐỀ BÀI
+
+Lớp có 2 đề, mỗi sinh viên làm đúng đề được phát:
+
+- Đề 07 (mã ghi trong tên: De07)
+- Đề 08 (mã ghi trong tên: De08)
+
+Thời gian làm bài: 45 phút.
+
+### 2. HẠN NỘP
+
+Trước 9h15 ngày 30/12/2026. Pull Request và commit cuối cùng đều phải trước giờ này.
+
+**⚠️ KHÔNG NỘP ĐÚNG HẠN: 0 ĐIỂM.**
+
+### 3. NƠI NỘP
+
+https://github.com/PTUDPTK23/CNTTK23E
+
+### 4. CÁCH NỘP
+
+Bước 1: Vào fork của mình, bấm Sync fork (chưa có fork thì bấm Fork).
+
+Bước 2: Trong thư mục `<Họ và tên> - <MSSV>` của mình, tạo thư mục KT2_De07 hoặc KT2_De08 theo đề được phát.
+
+Bước 3: Chép toàn bộ solution .NET vào đó, gồm project máy khách, dịch vụ gRPC, worker và tệp .proto dùng chung. KHÔNG nộp bin/, obj/, .vs/.
+
+Bước 4: Commit và push:
+
+```
+git add .
+git commit -m "KT2 - De07 - <MSSV> - <Họ và tên>"
+git push
+```
+
+Bước 5: Tạo Pull Request vào nhánh main, tiêu đề đúng mẫu:
+
+```
+KT2 - De07 - dtc245200xxx - Nguyễn Văn A
+```
+
+(làm đề 08 thì thay De07 bằng De08)
+
+### 5. LƯU Ý
+
+- Ghi đúng mã đề ở cả tên thư mục, commit và tiêu đề Pull Request.
+- KHÔNG đặt tiêu đề là "Bai2" hay "Bài 2", Pull Request sẽ bị đóng tự động.
+- Nếu có bình luận tự động yêu cầu đổi tiêu đề theo mẫu "Bai..." thì BỎ QUA.
+- Chỉ thêm/sửa file trong thư mục của mình.
+- Cần sửa bài thì push thêm vào Pull Request cũ, không tạo cái mới, và phải xong trước 9h15.
+
+## 📢 Thông báo – Bài 7: Event-driven và pub/sub
+
+- **Hạn nộp (lớp CNTT K23E):** đến **11h25 ngày 23/12/2026**. **Không nộp đúng hạn: 0 điểm.**
+- Tên PR: `Bai7 - MSSV - Họ tên`; chỉ sửa trong thư mục của mình.
+- Thang 10: Chạy được 4 · Phá thử có ảnh 2 · Giải thích 2 · `requests.http` 1 · Git & PR 1; cộng tối đa 0,5.
+- Tiêu chí đầy đủ: [TieuChiCham_Bai7.md](TieuChiCham_Bai7.md)
+- Bảng điểm tạm: [BangDiem_Bai7.md](BangDiem_Bai7.md)
+
 ## 📢 Thông báo – Bài 6: RabbitMQ và Worker Service (cập nhật 17/12/2026)
 
 **Hạn nộp (lớp CNTT K23E): đến 23h00 ngày 17/12/2026.** Không nộp: 0 điểm. Các bài cũ (Bài 1–5) không chấm trong đợt này.
